@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/images/realtime-harness-logo-dark.png">
-    <img src=".github/images/realtime-harness-logo.png" alt="Realtime Harness" width="160">
+    <img src=".github/images/realtime-harness-logo.png" alt="Realtime Harness" width="140">
   </picture>
   <br>
   Realtime Harness
