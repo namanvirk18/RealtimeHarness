@@ -5,9 +5,9 @@
   </picture>
   <br>
   Realtime Harness
-  <br>
-  <p align="center"><strong>Open-source harness for realtime voice models, with your tools and call records.</strong></p>
 </h1>
+
+<p align="center"><strong>Open-source harness for realtime voice models, with your tools and call records.</strong></p>
 
 <p align="center">
   <a href="https://github.com/HarnessRouter/RealtimeHarness" title="Star Realtime Harness on GitHub"><img src="https://img.shields.io/github/stars/HarnessRouter/RealtimeHarness?style=flat&amp;logo=github&amp;logoColor=white&amp;label=Stars&amp;labelColor=444c56&amp;color=285aff" alt="GitHub stars"></a>
