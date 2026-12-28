@@ -6,7 +6,7 @@
   <br>
   Realtime Harness
   <br>
-  <sub>Open-source harness for realtime voice models, with your tools and a record of every call.</sub>
+  <p align="center"><strong>Open-source harness for realtime voice models, with your tools and call records.</strong></p>
 </h1>
 
 <p align="center">
